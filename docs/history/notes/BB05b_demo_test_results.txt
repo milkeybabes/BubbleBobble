@@ -1,0 +1,9 @@
+Demo 1, round 1: 1320 frames; zero scores; no transition
+Demo 2, round 5: 1320 frames; zero scores; no transition
+Demo 3, round 22: 1320 frames; zero scores; no transition
+Demo 4, round 36: 1320 frames; zero scores; no transition
+Demo 5, round 25: 1320 frames; zero scores; no transition
+Demo 6, round 28: 1320 frames; zero scores; no transition
+Demo 7, round 50: 1320 frames; zero scores; no transition
+Real game RNG, scores, credits, record table unchanged
+Coin -> demo -> BEST 5; interrupt with coin OK

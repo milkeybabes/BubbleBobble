@@ -1,0 +1,8 @@
+272 score selections checked: 11 fruit kinds, 60 regular items, 54 special items and 11 generic popup values, both players
+attract 1800 frames OK
+credit and two-player intro/game 800 frames OK
+all 100 backgrounds, transitions and gameplay render calls OK
+record, name entry and game over draw calls OK
+3433 picture requests; 361 distinct tile/palette combinations; blank selections: [(0, 0, 1)]
+54 forced item effects / 18,900 update and draw frames OK
+Boss body, pickup, trapped and defeated draw paths OK

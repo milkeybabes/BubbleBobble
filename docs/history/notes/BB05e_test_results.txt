@@ -1,0 +1,12 @@
+Item 49: all 36 gem awards, door stages, exit to Round 3, drawing OK
+Item 50: all 36 gem awards, door stages, exit to Round 3, drawing OK
+Item 51: all 36 gem awards, door stages, exit to Round 3, drawing OK
+Two-player independent gem awards OK
+2400-frame timeout activates Skel-Monster
+g49: 36/36 raw gem positions match, descriptor 65h, timer 2399 on first active frame
+g50: 36/36 raw gem positions match, descriptor 65h, timer 2399 on first active frame
+g51: 36/36 raw gem positions match, descriptor 65h, timer 2399 on first active frame
+attract 1800 frames OK
+credit and two-player intro/game 800 frames OK
+all 100 backgrounds, transitions and gameplay render calls OK
+record, name entry and game over draw calls OK

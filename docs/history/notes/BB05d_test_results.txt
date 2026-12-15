@@ -1,0 +1,15 @@
+Tutorial: 1320 frames; five caption phases; max trapped 3 ; all four defeated; no catches
+Enemy screen y at tutorial frames 144/184/224: [(144, 33), (184, 73), (224, 113)] AVI reference 33/73/113
+Real game state isolated; coin interruption passed
+Demo 1, round 1: 1320 frames; zero scores; no transition
+Demo 2, round 5: 1320 frames; zero scores; no transition
+Demo 3, round 22: 1320 frames; zero scores; no transition
+Demo 4, round 36: 1320 frames; zero scores; no transition
+Demo 5, round 25: 1320 frames; zero scores; no transition
+Demo 6, round 28: 1320 frames; zero scores; no transition
+Demo 7, round 50: 1320 frames; zero scores; no transition
+Real game RNG, scores, credits, record table unchanged
+Coin -> tutorial -> demo -> BEST 5; interrupt with coin OK
+16 per-player chain cases: points, sound, pictures, owner isolation and 88-frame expiry passed
+sign 1225 frames; 760743 opaque pixels; 0 different frames []
+arrival 70 frames; 12671 opaque pixels; 0 different frames []

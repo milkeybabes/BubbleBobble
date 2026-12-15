@@ -1,0 +1,145 @@
+
+== play1
+in-game vs MAME play1 (891 frames)
+  bub     all frames match
+  enemy   all frames match
+  bubble  all frames match
+  drop    all frames match
+  skel    all frames match
+  water   all frames match
+  fire    all frames match
+  item    all frames match
+  dead    all frames match
+  dead-enemy frames compared: 0
+  caught at 1368 | MAME: 1368
+
+== bounce1
+in-game vs MAME bounce1 (1191 frames)
+  bub     all frames match
+  enemy   first mismatch (1790, 0, (24, 81), (np.int64(24), np.int64(80)))
+  bubble  all frames match
+  drop    all frames match
+  skel    all frames match
+  water   all frames match
+  fire    all frames match
+  item    all frames match
+  dead    all frames match
+  dead-enemy frames compared: 1027
+  caught at 1526 | MAME: 1526
+
+== chain1
+in-game vs MAME chain1 (1191 frames)
+  bub     first mismatch (1490, (64, 25), (np.int64(64), np.int64(26)))
+  enemy   first mismatch (1970, 0, (255, 96), (np.int64(211), np.int64(96)))
+  bubble  first mismatch (1490, 7, (4, 59, 37), (128, 58, 37))
+  drop    all frames match
+  skel    all frames match
+  water   all frames match
+  fire    all frames match
+  item    first mismatch (1918, 'regular', (0,), (1, 0, 0), 21, 35)
+  dead    first mismatch (1492, 2, (58, 37), (57, 37), 'path', '0x1')
+  dead-enemy frames compared: 1
+  caught at None | MAME: None
+
+== r6item
+in-game vs MAME r6item (1400 frames)
+  bub     all frames match
+  enemy   all frames match
+  bubble  all frames match
+  drop    all frames match
+  skel    all frames match
+  water   all frames match
+  fire    all frames match
+  item    all frames match
+  dead    all frames match
+  dead-enemy frames compared: 0
+  caught at 1557 | MAME: 1557
+
+== r45long
+in-game vs MAME r45long (3843 frames)
+  bub     all frames match
+  enemy   first mismatch (2556, 0, (24, 162), (np.int64(24), np.int64(161)))
+  bubble  all frames match
+  drop    all frames match
+  skel    first mismatch (3320, (1, 192, 24, 0, 0), (1, 192, 24, 200, 0))
+  water   all frames match
+  fire    all frames match
+  item    all frames match
+  dead    all frames match
+  dead-enemy frames compared: 0
+  caught at 4180 | MAME: 4179
+
+== it5
+in-game vs MAME it5 (861 frames)
+  bub     first mismatch (1699, (24, 24), (np.int64(0), np.int64(0)))
+  enemy   first mismatch (1751, 0, (255, 96), (np.int64(211), np.int64(96)))
+  bubble  all frames match
+  drop    all frames match
+  skel    all frames match
+  water   all frames match
+  fire    all frames match
+  item    first mismatch (1699, 'regular', (0,), (1, 0, 0), 21, 38)
+  dead    first mismatch (1699, 0, None, (0, 0), None, '0x49')
+  dead-enemy frames compared: 1642
+  caught at None | MAME: None
+
+== it9
+in-game vs MAME it9 (2661 frames)
+  bub     first mismatch (3430, (26, 222), (np.int64(0), np.int64(0)))
+  enemy   first mismatch (3480, 0, (255, 96), (np.int64(213), np.int64(96)))
+  bubble  all frames match
+  drop    all frames match
+  skel    all frames match
+  water   all frames match
+  fire    all frames match
+  item    all frames match
+  dead    all frames match
+  dead-enemy frames compared: 0
+  caught at None | MAME: None
+
+== it12
+in-game vs MAME it12 (2661 frames)
+  bub     first mismatch (3470, (26, 222), (np.int64(0), np.int64(0)))
+  enemy   first mismatch (3520, 0, (255, 96), (np.int64(213), np.int64(96)))
+  bubble  all frames match
+  drop    all frames match
+  skel    all frames match
+  water   all frames match
+  fire    all frames match
+  item    all frames match
+  dead    all frames match
+  dead-enemy frames compared: 0
+  caught at None | MAME: None
+
+== it13
+in-game vs MAME it13 (2661 frames)
+  bub     first mismatch (3461, (26, 222), (np.int64(0), np.int64(0)))
+  enemy   first mismatch (3511, 0, (255, 96), (np.int64(213), np.int64(96)))
+  bubble  all frames match
+  drop    all frames match
+  skel    all frames match
+  water   all frames match
+  fire    all frames match
+  item    all frames match
+  dead    all frames match
+  dead-enemy frames compared: 0
+  caught at None | MAME: None
+
+== join
+  p2 at 1321 arc state 4 (np.int64(40), np.int64(200)) mine (24, 216, 89)
+  p2 at 1411 arc state 1 (np.int64(24), np.int64(216)) mine (24, 216, 0)
+  p2 at 1450 arc state 1 (np.int64(24), np.int64(216)) mine (24, 216, 0)
+  p2 at 1600 arc state 1 (np.int64(24), np.int64(224)) mine (24, 224, 0)
+in-game vs MAME join (1361 frames)
+  bub     all frames match
+  enemy   all frames match
+  bubble  all frames match
+  drop    all frames match
+  skel    all frames match
+  water   all frames match
+  fire    all frames match
+  item    all frames match
+  dead    all frames match
+  dead-enemy frames compared: 0
+  bub2    all frames match
+  caught at 1364 | MAME: 1364

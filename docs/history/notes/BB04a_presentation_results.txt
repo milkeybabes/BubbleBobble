@@ -1,0 +1,4 @@
+attract 1800 frames OK
+credit and two-player intro/game 800 frames OK
+all 100 backgrounds, transitions and gameplay render calls OK
+record, name entry and game over draw calls OK

@@ -1,0 +1,23 @@
+21 chain cases passed: P1, P2, both; 1-7 enemies
+Ambient selection, uncollected letter requeue, next round carry and new-game reset passed
+Already-popped letter at clear awarded normally
+Round 19 controlled contact: False jump frames [0] rise 42
+Round 19 controlled contact: True jump frames [0, 29] rise 83
+10 replay reports unchanged
+Tutorial: 1320 frames; five caption phases; max trapped 3 ; all four defeated; no catches
+Enemy screen y at tutorial frames 144/184/224: [(144, 33), (184, 73), (224, 113)] AVI reference 33/73/113
+Real game state isolated; coin interruption passed
+Demo 1, round 1: 1320 frames; zero scores; no transition
+Demo 2, round 5: 1320 frames; zero scores; no transition
+Demo 3, round 22: 1320 frames; zero scores; no transition
+Demo 4, round 36: 1320 frames; zero scores; no transition
+Demo 5, round 25: 1320 frames; zero scores; no transition
+Demo 6, round 28: 1320 frames; zero scores; no transition
+Demo 7, round 50: 1320 frames; zero scores; no transition
+Real game RNG, scores, credits, record table unchanged
+Coin -> tutorial -> demo -> BEST 5; interrupt with coin OK
+Super=False, owner=1: NICE at 733, life at 890, 1110-frame handoff OK
+Super=False, owner=2: NICE at 733, life at 890, 1110-frame handoff OK
+Super=True, owner=1: NICE at 733, life at 890, 1110-frame handoff OK
+Super=True, owner=2: NICE at 733, life at 890, 1110-frame handoff OK
+Four full scene tests passed

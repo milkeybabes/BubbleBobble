@@ -1,0 +1,10 @@
+Item 23: 1024 group coordinates match across 32 outward-motion frames
+Item 25: 48/48 shake offsets match the original sprite records
+Both native shows complete; item 25 frozen player and collector bonus verified
+3433 picture requests; 361 distinct tile/palette combinations; blank selections: [(0, 0, 1)]
+54 forced item effects / 18,900 update and draw frames OK
+Boss body, pickup, trapped and defeated draw paths OK
+attract 1800 frames OK
+credit and two-player intro/game 800 frames OK
+all 100 backgrounds, transitions and gameplay render calls OK
+record, name entry and game over draw calls OK

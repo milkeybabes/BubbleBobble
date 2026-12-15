@@ -1,0 +1,20 @@
+100 round descriptor/variant transformations, 99 palette and scroll tests, boss construction OK
+Original eight-input sequence, duplicate/idle rejection, title isolation, coin/start, mode selection, persistence OK
+Original 1200-frame mode timeout and direct CLI bypass OK
+7 Super attract replays and independent normal tutorial complete
+Demo 1, round 1: 1320 frames; zero scores; no transition
+Demo 2, round 5: 1320 frames; zero scores; no transition
+Demo 3, round 22: 1320 frames; zero scores; no transition
+Demo 4, round 36: 1320 frames; zero scores; no transition
+Demo 5, round 25: 1320 frames; zero scores; no transition
+Demo 6, round 28: 1320 frames; zero scores; no transition
+Demo 7, round 50: 1320 frames; zero scores; no transition
+Real game RNG, scores, credits, record table unchanged
+Coin -> tutorial -> demo -> BEST 5; interrupt with coin OK
+Tutorial: 1320 frames; five caption phases; max trapped 3 ; all four defeated; no catches
+Enemy screen y at tutorial frames 144/184/224: [(144, 33), (184, 73), (224, 113)] AVI reference 33/73/113
+Real game state isolated; coin interruption passed
+attract 1800 frames OK
+credit and two-player intro/game 800 frames OK
+all 100 backgrounds, transitions and gameplay render calls OK
+record, name entry and game over draw calls OK

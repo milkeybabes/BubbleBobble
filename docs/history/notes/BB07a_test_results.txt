@@ -1,0 +1,15 @@
+6 captive animations, 384 frames each, 69,120 sprite selections; thresholds and skip guard PASS
+Normal/Super and solo/duo progression, arrival hold and release PASS
+Direct Round 19 and skip suppression PASS
+Both invitation paths: 72/28/180/72 frames, credit invitation, disappearance PASS
+Actual coin, join, 90-frame arrival, no inactive invitation during two-player play PASS
+P2 invitation archived RAM: 1072/1072 raw group coordinates match (entry, turn, display)
+Round 19 MAME screenshot: 3188/3188 visible captive pixels match, pose 115
+attract 1800 frames OK
+credit and two-player intro/game 800 frames OK
+all 100 backgrounds, transitions and gameplay render calls OK
+record, name entry and game over draw calls OK
+100 round descriptor/variant transformations, 99 palette and scroll tests, boss construction OK
+Original eight-input sequence, duplicate/idle rejection, title isolation, coin/start, mode selection, persistence OK
+Original 1200-frame mode timeout and direct CLI bypass OK
+7 Super attract replays and independent normal tutorial complete

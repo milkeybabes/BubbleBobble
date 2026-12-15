@@ -1,0 +1,5 @@
+factory record: P1 32/P2 20; separate stop, palette and 455-frame duration OK
+100 and ALL pictures OK
+single-player record has no Bob tower
+separate final-life rounds survive until record page; personal bests never decrease
+attract record and coin-interrupt palette restoration OK

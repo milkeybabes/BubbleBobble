@@ -1,0 +1,18 @@
+Round 3 Normal left exit: no-input return Y= 40
+Round 3 Normal right exit: no-input return Y= 40
+Round 3 Super left exit: no-input return Y= 40
+Round 3 Super right exit: no-input return Y= 40
+Both players, all four independent jump-input combinations PASS
+Non-exit carry unchanged; dead/joining/protected players excluded PASS
+Demo 1, round 1: 1320 frames; zero scores; no transition
+Demo 2, round 5: 1320 frames; zero scores; no transition
+Demo 3, round 22: 1320 frames; zero scores; no transition
+Demo 4, round 36: 1320 frames; zero scores; no transition
+Demo 5, round 25: 1320 frames; zero scores; no transition
+Demo 6, round 28: 1320 frames; zero scores; no transition
+Demo 7, round 50: 1320 frames; zero scores; no transition
+Real game RNG, scores, credits, record table unchanged
+Coin -> tutorial -> demo -> BEST 5; interrupt with coin OK
+Tutorial: 1320 frames; five caption phases; max trapped 3 ; all four defeated; no catches
+Enemy screen y at tutorial frames 144/184/224: [(144, 33), (184, 73), (224, 113)] AVI reference 33/73/113
+Real game state isolated; coin interruption passed

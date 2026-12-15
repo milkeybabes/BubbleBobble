@@ -1,0 +1,5 @@
+# BB07c — Water exit handoff
+
+Source: main CPU bank 2 A1A2–A221 (IDA linear 1A1A2–1A221). A1E3 sets raw sprite Y to water Y minus 8. At water Y=0, A1F9 writes 1 to E69C (P1 falling byte) or E6CE (P2 falling byte), then selects X=50h or A0h by bit 7 of the stream X. Player falling task 42E3 advances the sprite even with no direction input. Previous native code omitted the falling write. It also handled only the currently selected player and used P1 jump input for that player. Both player blocks now follow the two source branches. Normal falling physics, stream path, and audio balance are unchanged.
+
+Controlled tests isolate water exit from enemy collisions, using actual Round 3 maps and full game steps, both Normal and Super. Both exits return to visible Y=40 by the end of the 40-frame no-input test following ejection. Four independent jump input combinations, non-exit carry, and exclusions tested. Prior ten replay reports are byte-identical, seven demo streams and tutorial pass. Tests used the pygame shim. The archived r6water capture does not establish a controlled player ejection; no claim of full water-path or frame-exact MAME parity. Live PC test pending.

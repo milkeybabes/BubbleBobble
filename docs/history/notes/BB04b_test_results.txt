@@ -1,0 +1,9 @@
+11824 rare-picture selections checked; item 5 stage counts match captured 0/1/4/9/20 sequence
+3433 picture requests; 361 distinct tile/palette combinations; blank selections: [(0, 0, 1)]
+54 forced item effects / 18,900 update and draw frames OK
+Boss body, pickup, trapped and defeated draw paths OK
+Enemy round guide, normal life loss, 20 unlimited-life respawns, arcade record mode, GAME OVER command timing and OPL stop/restart: PASS
+attract 1800 frames OK
+credit and two-player intro/game 800 frames OK
+all 100 backgrounds, transitions and gameplay render calls OK
+record, name entry and game over draw calls OK

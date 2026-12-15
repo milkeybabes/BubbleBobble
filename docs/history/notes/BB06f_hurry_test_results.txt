@@ -1,0 +1,8 @@
+Full round clear: one ghost tune only, existing ghost fades, theme returns at transition: PASS
+Clear before ghost spawn / pending forced warning: PASS
+Original round 1 first-ghost clock threshold: 660 frames; surviving round rearm: 60 frames after fade: PASS
+Native FM sequence 30 -> 00 -> 18 -> 0F -> 2A -> 0F -> 30: PASS
+PCM RMS normal/warning/fast/ghost 1/ghost 2/return/normal: 0.042984 0.018554 0.030714 0.078358 0.097652 0.055976 0.042976
+YM3526 sustaining, non-sustaining and release envelopes: PASS
+Game warning, ghost, death and normal-theme restart commands: PASS
+Audio loop pauses device and synthesis, retains current/queued buffers, resumes without regeneration: PASS

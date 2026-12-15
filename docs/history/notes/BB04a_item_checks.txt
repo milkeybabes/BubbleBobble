@@ -1,0 +1,3 @@
+3433 picture requests; 361 distinct tile/palette combinations; blank selections: [(0, 0, 1)]
+54 forced item effects / 18,900 update and draw frames OK
+Boss body, pickup, trapped and defeated draw paths OK

@@ -1,0 +1,8 @@
+Single/two-player entry, late arrival, 15-frame burst, 2-frame handoff, no artificial fall: PASS
+75 archived release timer frames / 300 sprite positions and five normal-player handoffs match the original reference
+attract 1800 frames OK
+credit and two-player intro/game 800 frames OK
+all 100 backgrounds, transitions and gameplay render calls OK
+record, name entry and game over draw calls OK
+99 intro frames: single-player path preserved, both palettes, Bob start/end, both pop sprites OK
+Enemy round guide, normal life loss, 20 unlimited-life respawns, arcade record mode, GAME OVER command timing and OPL stop/restart: PASS

@@ -1,0 +1,11 @@
+# BB05c: English instructional attract page
+
+## Source and reference
+Main 2B20 sets ROUND to 64h, the separate tutorial room. The offline asset converter decodes its descriptor, palette, map, blocks and four Zen-chan spawn records using the same original map decoder as the 100 standard rounds. B1:A5BC is the player-one input stream. Main 2C83–2D69 draws the English captions from the length-prefixed strings at 2D73–2EC9. The timed phases are 330, 330, 120, 180 and 360 frames, the final phase flashes the clear instruction according to bit 4 of BC. Main 4258 proves active-low bit 1 moves right (increment sprite x) and bit 0 left (decrement sprite x); 4869 and 4B76 are jump and blow. BB05b's attract decoder had the two directions reversed. No change to ordinary controls.
+
+User AVI: the room/caption appears at frame 616 and second caption at 947. Template comparison of first enemy artwork against AVI frames 760, 800, 840 gives screen y positions 33, 73, 113. A 78-frame native enemy start gate matches these three samples (not a claim of exact scheduler reconstruction). The held coin sign at AVI frame 760 matches four decoded sprite groups at x206/222 and y184/200, palette 8; a static instance of this pose is used after frame 104. No AVI playback or frame images are included in the runtime.
+
+The tutorial uses an isolated native game and asset view of the original hidden room. It keeps the original input stream, real-game high scores, credits, RNG and statistics isolated. Native test runs all 1320 frames, traps three simultaneously and defeats all four without a player catch. All five caption phases are exercised; coin interruption is tested. Seven two-player demos still complete. All ten existing gameplay comparison reports are identical to BB05b.
+
+## Known incomplete fidelity
+Exact entry bubble motion and player task handoff; original sign entry/animation; regular bonus pickup shown in AVI (regular/special item scheduling disabled for this initial tutorial pass); giant chain scores; exact audio, remaining frame alignment, RNG, animation and full pixel parity. The current entry delay is inferred from three sampled enemy positions and not a complete translation of the original task scheduler. Actual pygame playback has not been tested in this environment. No changes to the regular gameplay or sound modules.
