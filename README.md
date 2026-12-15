@@ -7,7 +7,6 @@ An independent technical study of Taito’s 1986 arcade game, translated into na
 - **[Running Bubble Bobble](#quick-start-windows)** — installation, controls, settings and launch options (this README).
 - **[Bubble Bobble — Technical Deep Dive](docs/technical/TECHNICAL_DEEP_DIVE.md)** — illustrated account of the original hardware, graphics, physics, enemy logic, sound, boss routines and native translation.
 - **[The Secrets of Bubble Bobble](docs/secrets/THE_SECRETS_OF_BUBBLE_BOBBLE.md)** — illustrated reference to all 54 special items, hidden counters, scoring, bonus rounds, secret rooms and the one-hit boss shortcut.
-- [Verification and development evidence](docs/README.md) — test results and historical notes.
 
 Both companion documents are included in full as GitHub-readable Markdown, with their illustrations in adjacent `figures/` folders. No external download is needed to read them. Some illustrations use original-derived artwork; establish redistribution rights before publishing them.
 
