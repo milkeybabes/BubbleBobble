@@ -1,0 +1,2 @@
+Hex IDs, native isolated output, unchanged music lead-in, mixed effect, gain and WAV export: PASS
+23 isolated RMS 0.012022; 29 music RMS 0.070516; difference -15.37 dB

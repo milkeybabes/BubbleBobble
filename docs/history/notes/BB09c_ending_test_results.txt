@@ -1,0 +1,10 @@
+Happy P1 9457 frames: bonus, complete scroll, both records and high-score handoff PASS
+Happy P2 9457 frames: bonus, complete scroll, both records and high-score handoff PASS
+True P1 7057 frames: bonus, complete scroll, both records and high-score handoff PASS
+True P2 7057 frames: bonus, complete scroll, both records and high-score handoff PASS
+448 wipe row/phase pairs, 1888 scroll offsets, sound and continuation boundaries match archived solo capture
+Solo Normal boss handoff, 2483 ending frames, input isolation, rank, chest, score/lives and audio requests passed
+Solo Super boss handoff, 2483 ending frames, input isolation, rank, chest, score/lives and audio requests passed
+Round 100 Normal 600 live update frames; both players protected
+Round 100 Super 600 live update frames; both players protected
+Normal mortality, no-stun diagnostic, water carry, 80-hit threshold, 360-frame escape, 70-hit palette and independent pickup / respawn flags PASS

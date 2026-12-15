@@ -1,0 +1,7 @@
+# BB10g — Crayon (special item 47): immediate rainbow potion
+
+Original parent ROM a78-05-1.52, bank 2, CPU address 8AA9: `LD HL,E612; LD (HL),03; JP 88BD`. B2:88BD is also the item 12 dispatch target in B2:8AFF. It sets F531=FF, E737=1, E739=4 and E341=1. BB10f only implemented the first half: the three pending special items. BB10g calls the existing item 12 effect immediately after setting the pending count; the original crayon pickup receives its own score once, not an additional potion pickup award. The existing rainbow-potion scene, enemy removal, timer stop, tally and round handoff are reused. B2:85EB still consumes E612 on subsequent eligible rounds, giving items 11, 10, 9. Demo and round 100 exclusions are unchanged.
+
+The original item 47 counter is E60A (incremented on the 777-round rollover at main 225C). Source bytes confirm the immediate jump independently of the Chris Moore 1998 item list. The latter also describes this dual effect. Existing rainbow-potion timing and presentation limitations remain; this is not a new MAME parity measurement.
+
+Validation: tests/crayon_test.py passes natural counter selection, both player awards, immediate scene setup, full scene completion, three queued potions, no extra pickup award, boss/demo exclusion. item_counter_test.py, heart_test.py and item_presentation_test.py pass; the last covers 54 forced item effects over 18,900 update/draw frames. Tested using the existing non-rendering pygame shim; live appearance/audio and MAME comparison not rerun. No asset changes.

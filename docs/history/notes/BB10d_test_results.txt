@@ -1,0 +1,87 @@
+==== rank_life
+All four DIP starting ranks, simultaneous two-player +3, late join unchanged: PASS
+P1/P2 last-life floor clamp, rejoin, score and EXTEND cap, 5 visible reserve icons each: PASS
+30-round adaptive rank streak, all five floors: PASS
+==== cabinet
+Cabinet settings: /tmp/tmp1jc7wiki/settings.json: test failure
+Cabinet settings: /tmp/tmp1jc7wiki/settings.json: Expecting property name enclosed in double quotes: line 1 column 2 (char 1); using defaults
+All 64 gameplay DIP combinations: exact DSW-B bits, starting rank, P1/P2 initial and join lives, bonus table, factory score and title: PASS
+Every threshold for every schedule, exact crossing, no duplicate awards, separate P1/P2 and multiple crossings: PASS
+JSON defaults, draft/cancel, save/reload, restore defaults, atomic failure, invalid JSON fallback: PASS
+==== item_counter
+Two successive game starts: machine history retained; highest eligible item wins; new machine clears counters
+Game-start necklace threshold, two-player increment, three pending crayon choices across games OK
+768 previous-round time cases: P1 only, P2 only, both active (all 256 timer bytes)
+Skel/Hurry/skip priority and first-round range verified
+Attract bonus range, no special-item consumption, and machine history isolation verified
+777 round advances: rollover and crayon item selection verified
+Join, water-kill and death-clears-fast-timer integration verified
+Walking counter carry, shoe threshold, completed movement and blocked-step tests passed
+==== extend
+Super=False, owner=1: NICE at 733, life at 890, 1110-frame handoff OK
+Super=False, owner=2: NICE at 733, life at 890, 1110-frame handoff OK
+Super=True, owner=1: NICE at 733, life at 890, 1110-frame handoff OK
+Super=True, owner=2: NICE at 733, life at 890, 1110-frame handoff OK
+Four full scene tests passed
+==== lives_audio
+Enemy round guide, normal life loss, 20 unlimited-life respawns, arcade record mode, GAME OVER command timing and OPL stop/restart: PASS
+==== highscore
+P1 then P2, actual separate controls, re-ranking, scores (200000, 250000) PASS
+P1 then P2, actual separate controls, re-ranking, scores (250000, 200000) PASS
+P1 then P2, actual separate controls, re-ranking, scores (200000, 200000) PASS
+P1 only / P2 only / neither qualifies: PASS
+Earlier eliminated player keeps score and round: PASS
+SEX counter 0xf457 PASS
+TAK counter 0xe604 PASS
+STR counter 0xe605 PASS
+KTT counter 0xe606 PASS
+... counter 0xe607 PASS
+I.F counter 0xe608 PASS
+MTJ counter 0xe608 PASS
+NSO counter 0xe608 PASS
+KIM counter 0xe608 PASS
+YSH counter 0xe608 PASS
+Timeout: PASS
+==== scorestore
+High scores: /tmp/tmpuw0h2pcf/nested/scores.json: simulated failure; previous disk scores retained
+High scores: /tmp/tmpuw0h2pcf/nested/scores.json: Expecting value: line 1 column 1 (char 0); using factory defaults, disk saving disabled for this run
+High scores: /tmp/tmpuw0h2pcf/nested/scores.json: unsupported score file format; using factory defaults, disk saving disabled for this run
+Factory defaults, P1 immediate save, partial P2 isolation, P2 save, restart HUD, session-only records/counters: PASS
+Original hidden-initial replacement persists: PASS
+Timeout retains arcade blank initials: PASS
+Game-level cheat/demo isolation: PASS
+Every forced CLI test path isolated, including item zero: PASS
+Atomic replacement failure preserves previous scores, removes temp file: PASS
+Corrupt/unsupported files preserved with factory fallback: PASS
+==== startup_codes
+original activation, original title message, both players and upgrade lifecycle OK
+power activation, original title message, both players and upgrade lifecycle OK
+12 secret door/warp eligibility cases, late join and infinite-life deaths OK
+Separate title cycles combine codes; attract gameplay isolated
+==== secret_room
+Item 49: all 36 gem awards, door stages, exit to Round 3, drawing OK
+Item 50: all 36 gem awards, door stages, exit to Round 3, drawing OK
+Item 51: all 36 gem awards, door stages, exit to Round 3, drawing OK
+Two-player independent gem awards OK
+2400-frame timeout activates Skel-Monster
+==== rare_fireball
+All 65,536 random words tested: exactly 16 rare outcomes (FFF0..FFFF)
+Rare priority, forced eligible spawn, and ordinary next spawn passed
+32 animation frames, all eight original bank-2 pictures, lifetime and draw passed
+Both player contact and scoring paths, original P1 recipient branch, giant picture and sound passed
+Adjacent chain pop and uncollected round-clear burst passed
+Actual six round transitions: five refills, then normal bubbles
+Death double refill and 16-shot supply passed
+First-frame fireball movement, owner, sound and normal item stock reset passed
+Actual Round 3 simulation: diagnostic rare appears on frame 188; rounds 1 and 2 have no vents
+==== chain_score
+16 per-player chain cases: points, sound, pictures, owner isolation and 88-frame expiry passed
+==== boss_invincible
+Round 100 Normal 600 live update frames; both players protected
+Round 100 Super 600 live update frames; both players protected
+Normal mortality, no-stun diagnostic, water carry, 80-hit threshold, 360-frame escape, 70-hit palette and independent pickup / respawn flags PASS
+==== cooperative_ending
+Happy P1 9457 frames: bonus, complete scroll, both records and high-score handoff PASS
+Happy P2 9457 frames: bonus, complete scroll, both records and high-score handoff PASS
+True P1 7057 frames: bonus, complete scroll, both records and high-score handoff PASS
+True P2 7057 frames: bonus, complete scroll, both records and high-score handoff PASS

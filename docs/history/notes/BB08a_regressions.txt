@@ -1,0 +1,31 @@
+== demo_test.py
+Demo 1, round 1: 1320 frames; zero scores; no transition
+Demo 2, round 5: 1320 frames; zero scores; no transition
+Demo 3, round 22: 1320 frames; zero scores; no transition
+Demo 4, round 36: 1320 frames; zero scores; no transition
+Demo 5, round 25: 1320 frames; zero scores; no transition
+Demo 6, round 28: 1320 frames; zero scores; no transition
+Demo 7, round 50: 1320 frames; zero scores; no transition
+Real game RNG, scores, credits, record table unchanged
+Coin -> tutorial -> demo -> BEST 5; interrupt with coin OK
+== tutorial_test.py
+Tutorial: 1320 frames; five caption phases; max trapped 3 ; all four defeated; no catches
+Enemy screen y at tutorial frames 144/184/224: [(144, 33), (184, 73), (224, 113)] AVI reference 33/73/113
+Real game state isolated; coin interruption passed
+== item_presentation_test.py
+3433 picture requests; 361 distinct tile/palette combinations; blank selections: [(0, 0, 1)]
+54 forced item effects / 18,900 update and draw frames OK
+Boss body, pickup, trapped and defeated draw paths OK
+== startup_codes_test.py
+original activation, original title message, both players and upgrade lifecycle OK
+power activation, original title message, both players and upgrade lifecycle OK
+12 secret door/warp eligibility cases, late join and infinite-life deaths OK
+Separate title cycles combine codes; attract gameplay isolated
+== letter_queue_test.py
+21 chain cases passed: P1, P2, both; 1-7 enemies
+Ambient selection, uncollected letter requeue, next round carry and new-game reset passed
+Already-popped letter at clear awarded normally
+Round 19 controlled contact: False jump frames [0] rise 42
+Round 19 controlled contact: True jump frames [0, 29] rise 83
+== chain_score_test.py
+16 per-player chain cases: points, sound, pictures, owner isolation and 88-frame expiry passed

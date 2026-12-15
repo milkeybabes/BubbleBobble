@@ -1,0 +1,12 @@
+Happy P1 9457 frames: bonus, complete scroll, both records and high-score handoff PASS
+Happy P2 9457 frames: bonus, complete scroll, both records and high-score handoff PASS
+True P1 7057 frames: bonus, complete scroll, both records and high-score handoff PASS
+True P2 7057 frames: bonus, complete scroll, both records and high-score handoff PASS
+448 wipe row/phase pairs, 1888 scroll offsets, sound and continuation boundaries match archived solo capture
+Solo Normal boss handoff, 2483 ending frames, input isolation, rank, chest, score/lives and audio requests passed
+Solo Super boss handoff, 2483 ending frames, input isolation, rank, chest, score/lives and audio requests passed
+BB09d control : OPN jingle continues under credits ; OPL ending music starts
+Corrected : OPN jingle stops within four ticks and stays stopped ; OPL ending music starts
+BB09d control YM2203 PCM RMS 9337.880284576973
+Corrected YM2203 PCM RMS 0.0
+Original 04h stop group, full scroll-duration sequencer and unchanged OPL PCM PASS

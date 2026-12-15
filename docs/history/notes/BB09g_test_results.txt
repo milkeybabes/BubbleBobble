@@ -1,0 +1,4 @@
+90 transformation frames: both players, all three source-selected page-3 pictures and positions PASS
+Two distinct native 256x224 PNG captures, output directory and save invocation PASS: mock encoder (pygame unavailable)
+1436 actor frames: state, timer, path, visible group coordinates and solo walking position matched (phase resync at wipe handoff)
+8 cooperative descent/walk/transform paths, 180-frame hold, final pair and heart positions PASS

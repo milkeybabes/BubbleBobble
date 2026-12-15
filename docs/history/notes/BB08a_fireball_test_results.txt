@@ -1,0 +1,9 @@
+All 65,536 random words tested: exactly 16 rare outcomes (FFF0..FFFF)
+Rare priority, forced eligible spawn, and ordinary next spawn passed
+32 animation frames, all eight original bank-2 pictures, lifetime and draw passed
+Both player contact and scoring paths, original P1 recipient branch, giant picture and sound passed
+Adjacent chain pop and uncollected round-clear burst passed
+Actual six round transitions: five refills, then normal bubbles
+Death double refill and 16-shot supply passed
+First-frame fireball movement, owner, sound and normal item stock reset passed
+Actual Round 3 simulation: diagnostic rare appears on frame 188; rounds 1 and 2 have no vents

@@ -1,0 +1,11 @@
+Room 1: frozen entry, exit, seven black phases per direction and music handoff OK
+Room 2: frozen entry, exit, seven black phases per direction and music handoff OK
+Room 3: frozen entry, exit, seven black phases per direction and music handoff OK
+g49: 86/86 display-enable samples match E1CB
+g50: 86/86 display-enable samples match E1CB
+g51: 86/86 display-enable samples match E1CB
+Item 49: all 36 gem awards, door stages, exit to Round 3, drawing OK
+Item 50: all 36 gem awards, door stages, exit to Round 3, drawing OK
+Item 51: all 36 gem awards, door stages, exit to Round 3, drawing OK
+Two-player independent gem awards OK
+2400-frame timeout activates Skel-Monster

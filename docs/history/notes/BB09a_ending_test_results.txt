@@ -1,0 +1,3 @@
+448 wipe row/phase pairs, 1888 scroll offsets, sound and continuation boundaries match archived solo capture
+Solo Normal boss handoff, 2483 ending frames, input isolation, rank, chest, score/lives and audio requests passed
+Solo Super boss handoff, 2483 ending frames, input isolation, rank, chest, score/lives and audio requests passed

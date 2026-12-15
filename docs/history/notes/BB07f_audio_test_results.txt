@@ -1,0 +1,24 @@
+23: RMS 0.01202237, peak 0.05214478, SHA256 2f13a2f73c2b5650dd6b1cbc875309c8e236c5ed5c83f281e930106206baf614
+ first .6s RMS 0.019753452390432358
+29: RMS 0.07051641, peak 0.29576111, SHA256 1a06f385dce91f88d9987581012bd6d07e6c96f5d6677da5456d486bd0f9ef2f
+ first .6s RMS 0.06953204423189163
+11: RMS 0.00445845, peak 0.01807190, SHA256 97b3149e74eded4ac5e616812d61f5c986e89d15a2c1fcbaf53064ceb81e30ea
+30: RMS 0.04269494, peak 0.18740845, SHA256 82eb05a7182c8c67ed908f0f3909db3f8e09fd2d2444726c29cbf4175bffaef8
+2a: RMS 0.08852568, peak 0.16162109, SHA256 d8d29086456da230035a261581c424c811b7cebd3ece4ecee8520ef06b22d178
+23: RMS 0.02211548, peak 0.10455322, SHA256 305c973b8d7291e81fa4235a73b5d8322bf6e80908c061aebbb12ce619812ce2
+ first .6s RMS 0.0375702902674675
+29: RMS 0.07051641, peak 0.29576111, SHA256 1a06f385dce91f88d9987581012bd6d07e6c96f5d6677da5456d486bd0f9ef2f
+ first .6s RMS 0.06953204423189163
+11: RMS 0.00768804, peak 0.03115845, SHA256 8154376ec11ddea08e46947574d3acc5266d62fa0641864d571ee3f8cc8235ba
+30: RMS 0.04269494, peak 0.18740845, SHA256 82eb05a7182c8c67ed908f0f3909db3f8e09fd2d2444726c29cbf4175bffaef8
+2a: RMS 0.08852568, peak 0.16162109, SHA256 d8d29086456da230035a261581c424c811b7cebd3ece4ecee8520ef06b22d178
+Full signed YM2203 operator range, attenuation, original mixer routing, isolated and mixed lightning: PASS
+23 RMS 0.022115; 29 RMS 0.070516; ratio -10.07 dB
+Hex IDs, native isolated output, unchanged music lead-in, mixed effect, gain and WAV export: PASS
+23 isolated RMS 0.022115; 29 music RMS 0.070516; difference -10.07 dB
+Native FM sequence 30 -> 00 -> 18 -> 0F -> 2A -> 0F -> 30: PASS
+PCM RMS normal/warning/fast/ghost 1/ghost 2/return/normal: 0.042984 0.023295 0.033566 0.078358 0.097652 0.055976 0.042976
+YM3526 sustaining, non-sustaining and release envelopes: PASS
+Game warning, ghost, death and normal-theme restart commands: PASS
+Audio loop pauses device and synthesis, retains current/queued buffers, resumes without regeneration: PASS
+Enemy round guide, normal life loss, 20 unlimited-life respawns, arcade record mode, GAME OVER command timing and OPL stop/restart: PASS

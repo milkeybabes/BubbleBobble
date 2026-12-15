@@ -1,0 +1,8 @@
+Two successive game starts: machine history retained; highest eligible item wins; new machine clears counters
+Game-start necklace threshold, two-player increment, three pending crayon choices across games OK
+768 previous-round time cases: P1 only, P2 only, both active (all 256 timer bytes)
+Skel/Hurry/skip priority and first-round range verified
+Attract bonus range, no special-item consumption, and machine history isolation verified
+777 round advances: rollover and crayon item selection verified
+Join, water-kill and death-clears-fast-timer integration verified
+Walking counter carry, shoe threshold, completed movement and blocked-step tests passed

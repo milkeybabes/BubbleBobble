@@ -1,0 +1,52 @@
+== demo_test
+Demo 1, round 1: 1320 frames; zero scores; no transition
+Demo 2, round 5: 1320 frames; zero scores; no transition
+Demo 3, round 22: 1320 frames; zero scores; no transition
+Demo 4, round 36: 1320 frames; zero scores; no transition
+Demo 5, round 25: 1320 frames; zero scores; no transition
+Demo 6, round 28: 1320 frames; zero scores; no transition
+Demo 7, round 50: 1320 frames; zero scores; no transition
+Real game RNG, scores, credits, record table unchanged
+Coin -> tutorial -> demo -> BEST 5; interrupt with coin OK
+== tutorial_test
+Tutorial: 1320 frames; five caption phases; max trapped 3 ; all four defeated; no catches
+Enemy screen y at tutorial frames 144/184/224: [(144, 33), (184, 73), (224, 113)] AVI reference 33/73/113
+Real game state isolated; coin interruption passed
+== rare_fireball_test
+All 65,536 random words tested: exactly 16 rare outcomes (FFF0..FFFF)
+Rare priority, forced eligible spawn, and ordinary next spawn passed
+32 animation frames, all eight original bank-2 pictures, lifetime and draw passed
+Both player contact and scoring paths, original P1 recipient branch, giant picture and sound passed
+Adjacent chain pop and uncollected round-clear burst passed
+Actual six round transitions: five refills, then normal bubbles
+Death double refill and 16-shot supply passed
+First-frame fireball movement, owner, sound and normal item stock reset passed
+Actual Round 3 simulation: diagnostic rare appears on frame 188; rounds 1 and 2 have no vents
+== item_presentation_test
+3433 picture requests; 361 distinct tile/palette combinations; blank selections: [(0, 0, 1)]
+54 forced item effects / 18,900 update and draw frames OK
+Boss body, pickup, trapped and defeated draw paths OK
+== startup_codes_test
+original activation, original title message, both players and upgrade lifecycle OK
+power activation, original title message, both players and upgrade lifecycle OK
+12 secret door/warp eligibility cases, late join and infinite-life deaths OK
+Separate title cycles combine codes; attract gameplay isolated
+== letter_queue_test
+21 chain cases passed: P1, P2, both; 1-7 enemies
+Ambient selection, uncollected letter requeue, next round carry and new-game reset passed
+Already-popped letter at clear awarded normally
+Round 19 controlled contact: False jump frames [0] rise 42
+Round 19 controlled contact: True jump frames [0, 29] rise 83
+== chain_score_test
+16 per-player chain cases: points, sound, pictures, owner isolation and 88-frame expiry passed
+== water_wrap_test
+Round 3 Normal left exit: no-input return Y= 40
+Round 3 Normal right exit: no-input return Y= 40
+Round 3 Super left exit: no-input return Y= 40
+Round 3 Super right exit: no-input return Y= 40
+Both players, all four independent jump-input combinations PASS
+Non-exit carry unchanged; dead/joining/protected players excluded PASS
+== secret_flash_test
+Room 1: frozen entry, exit, seven black phases per direction and music handoff OK
+Room 2: frozen entry, exit, seven black phases per direction and music handoff OK
+Room 3: frozen entry, exit, seven black phases per direction and music handoff OK

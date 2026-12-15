@@ -1,0 +1,32 @@
+High scores: /tmp/tmpwp969482/nested/scores.json: simulated failure; previous disk scores retained
+High scores: /tmp/tmpwp969482/nested/scores.json: Expecting value: line 1 column 1 (char 0); using factory defaults, disk saving disabled for this run
+High scores: /tmp/tmpwp969482/nested/scores.json: unsupported score file format; using factory defaults, disk saving disabled for this run
+Factory defaults, P1 immediate save, partial P2 isolation, P2 save, restart HUD, session-only records/counters: PASS
+Original hidden-initial replacement persists: PASS
+Timeout retains arcade blank initials: PASS
+Game-level cheat/demo isolation: PASS
+Every forced CLI test path isolated, including item zero: PASS
+Atomic replacement failure preserves previous scores, removes temp file: PASS
+Corrupt/unsupported files preserved with factory fallback: PASS
+P1 then P2, actual separate controls, re-ranking, scores (200000, 250000) PASS
+P1 then P2, actual separate controls, re-ranking, scores (250000, 200000) PASS
+P1 then P2, actual separate controls, re-ranking, scores (200000, 200000) PASS
+P1 only / P2 only / neither qualifies: PASS
+Earlier eliminated player keeps score and round: PASS
+SEX counter 0xf457 PASS
+TAK counter 0xe604 PASS
+STR counter 0xe605 PASS
+KTT counter 0xe606 PASS
+... counter 0xe607 PASS
+I.F counter 0xe608 PASS
+MTJ counter 0xe608 PASS
+NSO counter 0xe608 PASS
+KIM counter 0xe608 PASS
+YSH counter 0xe608 PASS
+Timeout: PASS
+factory record: P1 32/P2 20; separate stop, palette and 455-frame duration OK
+100 and ALL pictures OK
+single-player record has no Bob tower
+separate final-life rounds survive until record page; personal bests never decrease
+attract record and coin-interrupt palette restoration OK
+Enemy round guide, normal life loss, 20 unlimited-life respawns, arcade record mode, GAME OVER command timing and OPL stop/restart: PASS
